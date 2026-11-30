@@ -3,9 +3,9 @@
 # base is pinned by digest; PHP_VERSION picks the stage (declared before the first FROM so it
 # is visible to every FROM).
 ARG PHP_VERSION
-FROM php:8.2-cli@sha256:118ef4fb1db5e866fb604f2f260da81f819a0a1eac87a4083f9194f48e00beee AS php-8.2
-FROM php:8.3-cli@sha256:aafe21201943a8a6e497ddfb471e2ce68ada76adede38c7d61fede8918b24319 AS php-8.3
-FROM php:8.4-cli@sha256:d63e8b80cd4c6cfd01cfa7c910522e299cdc7ca1a2b6d6563db48df3c17e6c55 AS php-8.4
+FROM php:8.2.36-cli@sha256:1d8c35f82a26f80a10e03d990509f9d29976070bce2a88a2f3c5fb6462ec40be AS php-8.2
+FROM php:8.3.37-cli@sha256:551a1dc058a0670db918a6e2fd1de70a124591dc057e3262f7573bd6111af9a8 AS php-8.3
+FROM php:8.4.28-cli@sha256:1afd622efcdd7623feca3562344097fb60c8078926e9961679f0c54657fac603 AS php-8.4
 
 FROM php-${PHP_VERSION}
 
